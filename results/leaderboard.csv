@@ -1,0 +1,3 @@
+ts,team,engine,build,params,qps,p99_ms,recall,ghosts,write_ratio,mem_mb,size_mb,slo_met,failed,score,insert_lag_p99_s,erasure_lag_p99_s
+2026-12-08 00:41:22,hv2A202603425,pg-halfvec,,ef_search=25,735.3,72.8,0.921,0,0.979,1051.6,185.6,False,"p99,no_errors,fresh",0.0,8.651,8.441
+2026-12-08 00:44:24,hv2A202603425,pg-halfvec,,ef_search=22,646.0,91.18,0.9133,0,0.992,1051.6,185.6,False,"p99,no_errors,fresh",0.0,9.482,9.358
